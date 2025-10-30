@@ -1,0 +1,80 @@
+<header>
+  <div class="nav-wrapper">
+    <div class="logo-container">
+      <a routerLink="/home" class="logo">SWEETSPOT ☺</a>
+    </div>
+    <nav>
+      <div class="nav-container">
+        <ul class="nav-tabs">
+          <li class="nav-tab"><a routerLink="/home">Home</a></li>
+          <li class="nav-tab dropdown">
+            <span (click)="toggleUserMenu()">Products</span>
+            <ul class="dropdown-menu" *ngIf="isUserMenuOpen">
+              <li class="nav-tab"><a routerLink="/birthday-cakes">BIRTHDAY CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/anniversary-cakes">ANNIVERSARY CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/designer-cakes">DESIGNER CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/regular-cakes">REGULAR CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/eggless-cakes">EGGLESS CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/pullmeup-cakes">PULL ME UP CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/bomb-cakes">BOMB CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/pinata-cakes">PINATA CAKES</a></li>
+              <li class="nav-tab"><a routerLink="/desserts">DESSERTS</a></li>
+            </ul>
+          </li>
+          <li class="nav-tab dropdown" *ngIf="user?.email; else loginTemplate">
+            <span (click)="toggleUserMenu()">{{ user?.name }}</span>
+            <ul class="dropdown-menu" *ngIf="isUserMenuOpen">
+              <li class="nav-tab"><a routerLink="/orders">Orders</a></li>
+              <li class="nav-tab"><a (click)="logout()">LogOff</a></li>
+            </ul>
+          </li>
+          <ng-template #loginTemplate>
+            <li class="nav-tab"><a routerLink="/login">Login</a></li>
+            <li class="nav-tab"><a routerLink="/register">SignUp</a></li>
+          </ng-template>
+          <li class="nav-tab"><a routerLink="/cart-page">Cart🛒 <span>({{ cartQuantity }})</span></a></li>
+          <li *ngIf="user?.isAdmin" class="nav-tab"><a routerLink="/admin-dashboard">Dashboard</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+
+
+
+
+
+
+
+
+
+    <!--
+<header>
+  <div class="container">
+    <a routerLink="/home" class="logo">SWEETSPOT ☺</a>
+    <nav>
+      <ul>
+        <li>
+          <a routerLink="/login">Login</a>
+        </li>
+        <li class="menu-container">
+          <a routerLink="/dashboard">{{loggedUser?.name}}</a>
+          <div class="menu">
+            <a routerLink="/profile">Profile</a>
+            <a routerLink="/orders">Orders</a>
+            <a class="btn btn-primary" type="button" (click)="onLogoff()">LogOff</a>
+          </div>
+        </li>
+        <li>
+          <a routerLink="/cart-page">
+            Cart <span>{{cartQuantity}}</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+-->

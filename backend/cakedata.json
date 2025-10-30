@@ -1,0 +1,816 @@
+[
+  {
+    "id": "1",
+    "name": "Artistic Chocolate Pleasure Cake",
+    "price": 700,
+    "favorite": false,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_5885.jpg",
+    "tags": "Cakes,Eggless,Home,regular"
+  },
+  {
+    "id": "2",
+    "name": "Rasmalai Pista Cream Cake",
+    "price": 795,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/luscious-rasmalai-pista-cream-cake-9815470ca-A.JPG",
+    "tags": "Cakes,Home,regular"
+  },
+  {
+    "id": "3",
+    "name": "Eggless Divine Butterscotch Cake",
+    "price": 560,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_1964_0.jpg",
+    "tags": [
+      "Cakes",
+      "eggless ",
+      "Home"
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Chocolate Truffle Cake",
+    "price": 595,
+    "favorite": true,
+    "stars": 3.3,
+    "imageUrl": "https://imgcdn.floweraura.com/blue-orchids-bouquet-n-choco-cake-9813430co-C_1.jpg",
+    "tags": "Cakes,Home,regular"
+  },
+  {
+    "id": "5",
+    "name": "Vanilla Florets Birthday Cake",
+    "price": 645,
+    "favorite": false,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/happy-birthday-vanilla-cake-9794330ca-AA.jpg",
+    "tags": [
+      "Cakes",
+      "Home",
+      "birthday"
+    ]
+  },
+  {
+    "id": "6",
+    "name": "Easter Special Black Forest Cake",
+    "price": 595,
+    "favorite": false,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_4100.jpg",
+    "tags": "Cakes,Eggless,Home,regular"
+  },
+  {
+    "id": "7",
+    "name": "Good Floral White Forest Cakes",
+    "price": 580,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/floral-white-forest-cake-9794050ca-A_0.jpg",
+    "tags": "Cakes,Eggless,Home,regular,birthday"
+  },
+  {
+    "id": "8",
+    "name": "Butterscotch Swirls Cake",
+    "price": 599,
+    "favorite": false,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/butterscotch-reverie-a.jpg",
+    "tags": [
+      "Cakes",
+      "birthday",
+      "eggless",
+      "Home"
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Chocolaty Jems Eggless Cake",
+    "price": 749,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/chocolaty-jems-eggless-cake-9913200ca_0.jpg",
+    "tags": "Cakes,Home,eggless,regular"
+  },
+  {
+    "id": "10",
+    "name": "Decadent Chocolate Cake With Birthday Topper",
+    "price": 845,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/decadent-chocolate-cake-with-birthday-topper-9936880ca-AA.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "11",
+    "name": "Angelic Mini Cream Chocolate Cake 300gm",
+    "price": 395,
+    "favorite": false,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/cool-blue-birthday-mini-cream-cake-9800510ca-A.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "12",
+    "name": "Classic Happy Birthday Vanilla Cake",
+    "price": 650,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/creamy-eggless-hbd-cake-9913220ca-AAA.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "13",
+    "name": "Decadent Black Forest Cake With Birthday Topper",
+    "price": 680,
+    "favorite": false,
+    "stars": 4.4,
+    "imageUrl": "https://imgcdn.floweraura.com/decadent-black-forest-cake-with-birthday-topper-9814460ca-A_0.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "14",
+    "name": "Berry Bliss Fruit Red Velvet Cake",
+    "price": 800,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/berry-bliss-red-velvet-cake-9797260ca-E_0.jpg",
+    "tags": "birthday,regular"
+  },
+  {
+    "id": "15",
+    "name": "Birthday Chocolate Oreo Cake",
+    "price": 790,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/birthday-chocolate-oreo-cake-9803250ca-A_0.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "16",
+    "name": "Eggless Decadent Red Velvet Cake",
+    "price": 690,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/velvet-cake_b.jpg",
+    "tags": "birthday,eggless"
+  },
+  {
+    "id": "17",
+    "name": "Kitkat Cake With Happy Birthday Topper",
+    "price": 700,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/kitkat-cake-with-happy-birthday-topper-9801190ca-A.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "18",
+    "name": "Scrumptious Butterscotch Dream Cake",
+    "price": 590,
+    "favorite": false,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/simply-sinful-butterscotch-cake-9871050ca-AAA.jpg",
+    "tags": "birthday,regular"
+  },
+  {
+    "id": "19",
+    "name": "Cherry Kissed Black Forest Birthday Cake",
+    "price": 600,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/cherry-kissed-black-forest-birthday-cake-9801200ca-A.jpg",
+    "tags": "birthday"
+  },
+  {
+    "id": "20",
+    "name": "Eggless Black Forest Anniversary Cake",
+    "price": 600,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/chocolate-bliss-heart-cake-9797530ca-A_0.jpg",
+    "tags": "a,eggless"
+  },
+  {
+    "id": "21",
+    "name": "Red Velvet Anniversary Cake With Topper",
+    "price": 750,
+    "favorite": false,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/red-velvet-cake-with-anniversary-cake-topper-9794620ca-A_0.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "22",
+    "name": "Choco Truffle Anniversary Cake",
+    "price": 595,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_4888.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "23",
+    "name": "Happy Anniversary Colourful Chocolate Cake",
+    "price": 590,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/colourful-anniversary-chocolate-cake-9797250ca-A_0.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "24",
+    "name": "Floral Heart Pink Choco Cake",
+    "price": 550,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/floral-heart-pink-choco-cake-9798790ca-A_0.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "25",
+    "name": "Flavorful Rose Adorned Cake",
+    "price": 570,
+    "favorite": false,
+    "stars": 4.4,
+    "imageUrl": "https://imgcdn.floweraura.com/flavorful-rose-adorned-cake-9807880ca-A_1.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "26",
+    "name": "Eggless Captivating Vanilla Cake",
+    "price": 510,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/eggless-anniversary-vanilla-cake-9913230ca-AA.jpg",
+    "tags": "anniversary,eggless,regular"
+  },
+  {
+    "id": "27",
+    "name": "White N Red Happy Anniversary Cake",
+    "price": 800,
+    "favorite": true,
+    "stars": 5,
+    "imageUrl": "https://imgcdn.floweraura.com/anniversary-white-n-red-cake-9797420ca-A_0.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "28",
+    "name": "Diamond Heart Pinata Cake",
+    "price": 1000,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/diamond-heart-pinata-cake-9891020ca-A.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "29",
+    "name": "Six Month Anniversary Cake",
+    "price": 1100,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/IMG_7447.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "30",
+    "name": "Golden Radiance Pinata Chocolate Cake",
+    "price": 1250,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/golden-radiance-pinata-chocolate-cake-9797540ca-A_0.jpg",
+    "tags": "anniversary"
+  },
+  {
+    "id": "31",
+    "name": "Flavorful Unicorn Fondant Cake",
+    "price": 2000,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/flavorful-unicorn-fondant-cake-9782040ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "32",
+    "name": "Colourful Cocomelon Fondant Cake",
+    "price": 1900,
+    "favorite": false,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/colourful-cocomelon-fondant-cake-9821820ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "33",
+    "name": "Creamy Cute Lion Theme Designer Cake",
+    "price": 1100,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/creamy-cute-lion-theme-designer-cake-9796370ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "34",
+    "name": "Unicorn 1st B'day Kids Cake",
+    "price": 2100,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/baby-pink-unicorn-kids-cake-9799220ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "35",
+    "name": "Creamy Delight Tiger Designer Cake",
+    "price": 1050,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/creamy-delight-tiger-theme-cake-9796380ca-C_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "36",
+    "name": "Cricket Fun Cake",
+    "price": 2500,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/cricket-fun-cake-9820610ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "37",
+    "name": "Sleepy Bear Designer Cake",
+    "price": 2100,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/sleepy-bear-cake-9934170ca.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "38",
+    "name": "Tweety Bird Designer Cake",
+    "price": 1050,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/tweety-bird-designer-cake-9796230ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "39",
+    "name": "Marvelous Heroes Cake",
+    "price": 2250,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/marvelous-heroes-cake-9821790ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "40",
+    "name": "Cricket Craze Cream Cake",
+    "price": 2550,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/cricket-craze-cream-cake-9820700ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "41",
+    "name": "Fierce Tiger Designer Fondant Cake",
+    "price": 2300,
+    "favorite": false,
+    "stars": 4.4,
+    "imageUrl": "https://imgcdn.floweraura.com/fierce-tiger-theme-fondant-cake-9795400ca-A_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "42",
+    "name": "Fun Spidey Design Cake",
+    "price": 1100,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_1425_0.jpg",
+    "tags": "designer"
+  },
+  {
+    "id": "43",
+    "name": "Rainbow Vanilla Cream Cake",
+    "price": 595,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/rainbow-vanilla-cream-cake-9788760ca-A_0.jpg",
+    "tags": "r"
+  },
+  {
+    "id": "44",
+    "name": "Kitkat Gems Choco Cake",
+    "price": 849,
+    "favorite": false,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/CS05-A.jpg",
+    "tags": "r"
+  },
+  {
+    "id": "45",
+    "name": "Eggless Choco Swirl Cake",
+    "price": 690,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/buttercream-chocolate-swirl-cake-9871040ca-A_0.jpg",
+    "tags": "r,eggless"
+  },
+  {
+    "id": "46",
+    "name": "Iconic Eggless Strawberry Cake",
+    "price": 555,
+    "favorite": true,
+    "stars": 4.4,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_0993.jpg",
+    "tags": "eggless"
+  },
+  {
+    "id": "47",
+    "name": "Eggless Pineapple Cake",
+    "price": 520,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_5986_0.jpg",
+    "tags": "eggless"
+  },
+  {
+    "id": "48",
+    "name": "Eggless Coffee Cake",
+    "price": 620,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/eggless-coffee-cake-9913290ca-AAA.jpg",
+    "tags": "eggless"
+  },
+  {
+    "id": "49",
+    "name": "Eggless Red Velvet Cake",
+    "price": 795,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/Heartfelt Red Velvet Cake A_0.jpg",
+    "tags": "eggless"
+  },
+  {
+    "id": "50",
+    "name": "Choco Dipped Cherries Black Forest Heart Cake",
+    "price": 699,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/eggless-heart-shaped-black-forest-cake-9913210ca-AA.jpg",
+    "tags": "eggless"
+  },
+  {
+    "id": "51",
+    "name": "Choco Pull Me Up Cake",
+    "price": 1400,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/choco-pull-me-up-cake-9888960ca-A_0.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "52",
+    "name": "Kit Kat Pull me Up cake",
+    "price": 1500,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/PMU02-D.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "53",
+    "name": "Choco Gems Pull Me Up Cake",
+    "price": 1450,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/PMU01-A.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "54",
+    "name": "Ferrero Surprise Delight",
+    "price": 1450,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/ferrero-surprise-delight-9870800ca-A_0.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "55",
+    "name": "Choco Vanilla Pull Me Up Cake",
+    "price": 1450,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/drooling-pull-me-up-cake-9889150ca-C.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "56",
+    "name": "Chocolaty Pull Me Up Cake",
+    "price": 1500,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/PMU05-A_0.jpg",
+    "tags": "pullmeup"
+  },
+  {
+    "id": "57",
+    "name": "Black Forest Blast Bomb Cake",
+    "price": 3000,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/black-forest-blast-bomb-cake-9860880ca-A_0.jpg",
+    "tags": "bomb"
+  },
+  {
+    "id": "58",
+    "name": "Velvicious Bombastic Delight",
+    "price": 2000,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/velvicious-bombastic-delight-9860850ca-D_0.jpg",
+    "tags": "bomb"
+  },
+  {
+    "id": "59",
+    "name": "Choco Tiktik Bomb",
+    "price": 2000,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/choco-tiktik-bomb-9860860ca-A_0.jpg",
+    "tags": "bomb"
+  },
+  {
+    "id": "60",
+    "name": "Yummy Pineapple Explosion",
+    "price": 2000,
+    "favorite": false,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/yummy-pineapple-explosion-9860870ca-A_0.jpg",
+    "tags": "bomb"
+  },
+  {
+    "id": "61",
+    "name": "Bombing Ferrero Delight",
+    "price": 2000,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/bombing-ferrero-delight-9860840ca-C_0.jpg",
+    "tags": "bomb"
+  },
+  {
+    "id": "62",
+    "name": "Golden Blush Pinata Heart Cake",
+    "price": 1200,
+    "favorite": false,
+    "stars": 4.2,
+    "imageUrl": "https://imgcdn.floweraura.com/golden-blush-pinata-heart-cake-9791860ca-A_0.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "63",
+    "name": "Adorable Unicorn Pinata Cake",
+    "price": 1400,
+    "favorite": true,
+    "stars": 4.3,
+    "imageUrl": "https://imgcdn.floweraura.com/adorable-unicorn-pinata-cake-9794350ca-A_0.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "64",
+    "name": "Black Forest Pinata Cake",
+    "price": 1300,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/black-forest-pinata-cake-9890990ca-A.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "65",
+    "name": "Chocolate Pinata Cake",
+    "price": 1299,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/chocolate-pinata-cake-9888980ca-A_0.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "66",
+    "name": "Choco Spidy Pinata Cake",
+    "price": 1300,
+    "favorite": false,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/choco-spidy-pinata-cake-9871030ca-A_0.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "67",
+    "name": "Ball of Chocolaty Passion",
+    "price": 1500,
+    "favorite": true,
+    "stars": 4.8,
+    "imageUrl": "https://imgcdn.floweraura.com/ball-of-chocolaty-passion-9872490ca-C.jpg",
+    "tags": "pinata"
+  },
+  {
+    "id": "68",
+    "name": "Valentines Special Chocolate Cupcakes",
+    "price": 300,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/valentines-special-chocolate-cupcakes-9790550ca-B_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "69",
+    "name": "Mango Jar Cake Duo For Mom",
+    "price": 500,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/mango-jar-cake-duo-for-mom-9778760jca-A.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "70",
+    "name": "Valentines Heart Chocolate Cup Cakes Set Of 6",
+    "price": 600,
+    "favorite": false,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/valentines-heart-chocolate-cupckae-set-of-6-9790490ca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "71",
+    "name": "Six Halloween Chocolate Cupcakes",
+    "price": 545,
+    "favorite": true,
+    "stars": 4.4,
+    "imageUrl": "https://imgcdn.floweraura.com/six-halloween-chocolate-cupcakes-9798810cca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "72",
+    "name": "Chocolate N Pineapple Valentines Special Cupcakes",
+    "price": 645,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/chocolate-n-pineapple-valentines-special-cupcakes-9790450ca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "73",
+    "name": "Batman Black N Yellow Cream Cupcakes",
+    "price": 649,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/Batman-Black-N-Yellow-Cream-Cupcakes-9853450cca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "74",
+    "name": "Sprinkle Pineapple N Choco Chip Cupcakes",
+    "price": 4.4,
+    "favorite": true,
+    "stars": 245,
+    "imageUrl": "https://imgcdn.floweraura.com/sprinkle-pineapple-n-choco-chip-cupcakes-9803380ca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "75",
+    "name": "Decadent Red Velvet Jar Cake Duo",
+    "price": 390,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/decadent-red-velvet-jar-cake-duo-9803410ca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "76",
+    "name": "Chocoholic Cupcake Treat",
+    "price": 499,
+    "favorite": false,
+    "stars": 4.5,
+    "imageUrl": "https://imgcdn.floweraura.com/chocoholic-cupcake-treat-9952230cca-A.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "77",
+    "name": "Oreo And Red Velvet Jar Cake",
+    "price": 454,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/oreo-and-red-velvet-jar-cake-9952270jca-A.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "78",
+    "name": "Sinful Chocolate N Red Velvet Pastries",
+    "price": 450,
+    "favorite": false,
+    "stars": 4.7,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_9118.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "79",
+    "name": "Heavenly Duo Of Butterscotch N Red Velvet Pastry",
+    "price": 454,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://imgcdn.floweraura.com/DSC_9107.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "80",
+    "name": "Decadent Duo Of Choco Cupcakes N Jar Cakes",
+    "price": 690,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://imgcdn.floweraura.com/decadent-duo-of-choco-cupcakes-n-jar-cakes-9803430ca-A_0.jpg",
+    "tags": "desserts"
+  },
+  {
+    "id": "81",
+    "name": "Mithai Medley Box",
+    "price": 2599,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://www.fnp.com/images/pr/l/v20240417111031/mithai-medley-box_2.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "82",
+    "name": "Artisanal Gourmet Laddoo Box",
+    "price": 1400,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://www.fnp.com/images/pr/x/v20240417111042/artisanal-gourmet-laddoo-box_2.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "83",
+    "name": "Chocolate Chip Cookies",
+    "price": 250,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://theobroma.in/cdn/shop/files/HIGHRESEgglessChocolateChipCookies-Square.jpg?v=1711188293",
+    "tags": "extra"
+  },
+  {
+    "id": "84",
+    "name": "Delectable Chocolates In Floral Box 21 Pcs",
+    "price": 800,
+    "favorite": true,
+    "stars": 4.6,
+    "imageUrl": "https://www.fnp.com/images/pr/l/v20190509232339/delectable-chocolates-in-floral-box-21-pcs_1.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "85",
+    "name": "Personalised Birthday Ferrero Box",
+    "price": 1340,
+    "favorite": true,
+    "stars": 4.7,
+    "imageUrl": "https://www.fnp.com/images/pr/x/v20200917155926/personalised-birthday-ferrero-box_1.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "86",
+    "name": "Chocolate Coated Biscuits",
+    "price": 255,
+    "favorite": false,
+    "stars": 4.3,
+    "imageUrl": "https://theobroma.in/cdn/shop/files/HIGHRESChocolateCoatedBiscuits-InstagramFeeds01.jpg?v=1711187872",
+    "tags": "extra"
+  },
+  {
+    "id": "87",
+    "name": "Royal Feast of Sweets",
+    "price": 3100,
+    "favorite": true,
+    "stars": 4.5,
+    "imageUrl": "https://www.fnp.com/images/pr/x/v20230508184604/royal-feast-of-sweets_1.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "88",
+    "name": "Chokola Cosmos Premium Chocolate Hamper",
+    "price": 1550,
+    "favorite": true,
+    "stars": 4.9,
+    "imageUrl": "https://www.fnp.com/images/pr/x/v20221108205332/chokola-cosmos-premium-chocolate-hamper_1.jpg",
+    "tags": "extra"
+  },
+  {
+    "id": "89",
+    "name": "Artisanal Assorted Laddoo Box",
+    "price": 900,
+    "favorite": false,
+    "stars": 4.6,
+    "imageUrl": "https://www.fnp.com/images/pr/l/v20240417111039/artisanal-assorted-laddoo-box_1.jpg",
+    "tags": "extra"
+  }
+]
